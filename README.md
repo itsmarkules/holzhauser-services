@@ -14,4 +14,4 @@ Run `npm run lint` and `npm run build` to check the project.
 
 ## Estimate form
 
-The estimate form currently submits to the existing Formspree endpoint in `components/InquiryForm.tsx`. Replace it with the endpoint connected to the cleaning business inbox before publishing.
+Online estimate requests are temporarily unavailable. Before re-enabling the form, connect it to the Formspree endpoint for the cleaning business inbox.
