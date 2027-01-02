@@ -1111,6 +1111,14 @@ button:not(:disabled) {
     gap: 38px;
   }
 
+  .promise__decoration {
+    right: -3%;
+    bottom: -75px;
+    color: var(--lime);
+    font-size: 220px;
+    opacity: 0.09;
+  }
+
   .promise h2 {
     max-width: 400px;
     font-size: clamp(39px, 10vw, 52px);

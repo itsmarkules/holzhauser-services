@@ -18,8 +18,7 @@ export default function Header() {
 
                 <div className="navigation__links">
                     <a href="#services">Our services</a>
-                    <a href="#about">Why Holzhauser</a>
-                    <a href="#process">How it works</a>
+                    <a href="#quote">Request a quote</a>
                 </div>
 
                 <a className="button button--nav" href="#quote">
